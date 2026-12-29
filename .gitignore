@@ -1,0 +1,28 @@
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+credentials
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+# Generated artifacts
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+target/
+dist/
+*.log
+# Local evidence and notes
+private-evidence/
+*.zip
+.DS_Store
